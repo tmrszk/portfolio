@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Zen+Kaku+Gothic+New&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/splide.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Saito's Portfolio</title>
+    <meta name="description" content="ポートフォリオサイト">
+</head>
+
+<body>
+    <header class="fixed-top" id="header">
+        <!--メインメニュー-->
+        <nav class="navbar navbar-expand-md navbar-light">
+            <div class="container d-flex align-items-center my-2">
+                <a class="navbar-brand" href="#">
+                    <h1 class="m-0 title english">Saito's Portfolio</h1>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end spMenu" tabindex="-1" id="offcanvasNavbar">
+                    <div class="offcanvas-header">
+                        <span class="offcanvas-title fw-bold">Menu</span>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <!--PC用メニュー-->
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 d-none d-md-flex">
+                            <li class="nav-item"><a href="#profile">Profile</a></li>
+                            <li class="nav-item"><a href="#skill">Skill</a></li>
+                            <li class="nav-item"><a href="#works">Works</a></li>
+                            <li class="nav-item"><a href="#moreAboutMe">More About Me</a></li>
+                            <li class="nav-item"><a href="#contact">Contact</a></li>
+                        </ul>
+                        <!--スマホ用メニュー-->
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 d-md-none">
+                            <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#skill">Skill</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#works">Works</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#moreAboutMe">More About Me</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h2 class="hero-title english">Saito's Portfolio</h2>
+            <p class="hero-subtitle english">Systems Engineer</p>
+        </div>
+
+        <div class="section">
+            <div class="inner-section mx-auto" id="profile">
+                <div class="section-title-block">
+                    <h2 class="section-title">
+                        <span>Profile</span>
+                    </h2>
+                </div>
+                <div class="container profile-container">
+                    <div class="d-md-flex justify-content-center contentBody">
+                        <div class="profileImage text-center">
+                            <img src="image/profile.png">
+                        </div>
+                        <div class="ms-md-4">
+                            <h3 class="english text-muted">Saito Saito</h3>
+                            <p>
+                                大阪府出身・在住。<br>
+                                2022年より3年半、ユーザー系SIer企業にてシステムエンジニアとして勤務しました。<br>
+                                業務システムの保守・運用担当として、保守開発、データベース保守、障害対応などを経験しております。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="inner-section" id="skill">
+                <div class="section-title-block">
+                    <h2 class="section-title">
+                        <span>Skill</span>
+                    </h2>
+                </div>
+                <p class="explanation" style="font-size: 14.5px;">
+                    業務外で利用のものは※をつけています。<br>
+                    <br>
+                    ★☆☆：調べながらの読解・データ確認が可能<br>
+                    ★★☆：サンプルや解説を調べて機能実装が可能<br>
+                    ★★★：実務での調査・既存改修を自力で対応<br>
+                </p>
+                <div class="container skill-container">
+                    <div class="row g-5">
+                        <div class="col-12 p-1 p-md-4">
+                            <div class="card h-100">
+                                <div class="card-body skill-card">
+                                    <h3 class="card-title">バックエンド</h3>
+                                    <p class="skillExplanation">フレームワークは、業務ではstruts、業務外ではSpring
+                                        Bootを使用。<br>業務では保守運用時、コードの調査を行う機会が多かったため、<br
+                                            class="d-none d-md-block">コード内容の把握が得意です。</p>
+                                    <table class="skill-table">
+                                        <tr class="skill-tr">
+                                            <th class="skill-th">技術</th>
+                                            <th class="skill-th">経験年数</th>
+                                            <th class="skill-th">スキル</th>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">Java7</td>
+                                            <td class="skill-th">3.5年</td>
+                                            <td class="skill-th">★★★</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Java11</td>
+                                            <td class="skill-th">0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 p-1 p-md-4">
+                            <div class="card h-100">
+                                <div class="card-body skill-card">
+                                    <h3 class="card-title">DB</h3>
+                                    <p class="skillExplanation">保守運用にて数百カラム・数千万行以上のテーブルを扱う機会があり、<br class="d-none d-md-block">複雑な集計、更新系SQLの構築が可能です。
+                                    </p>
+                                    <table class="skill-table">
+                                        <tr class="skill-tr">
+                                            <th class="skill-th">技術</th>
+                                            <th class="skill-th">経験年数</th>
+                                            <th class="skill-th">スキル</th>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">oracle</td>
+                                            <td class="skill-th">1.0年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">DB2</td>
+                                            <td class="skill-th">2.5年</td>
+                                            <td class="skill-th">★★★</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※PostgreSQL</td>
+                                            <td class="skill-th">0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+
+
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 p-1 p-md-4">
+                            <div class="card h-100">
+                                <div class="card-body skill-card">
+                                    <h3 class="card-title">フロントエンド</h3>
+                                    <p class="text-center">基本的な読み書きが可能です。</p>
+                                    <table class="skill-table">
+                                        <tr class="skill-tr">
+                                            <th class="skill-th">技術</th>
+                                            <th class="skill-th">経験年数</th>
+                                            <th class="skill-th">スキル</th>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">HTML</td>
+                                            <td class="skill-th">3.5年 ※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">CSS</td>
+                                            <td class="skill-th">3.5年 ※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">JSP</td>
+                                            <td class="skill-th">3.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Thymeleaf</td>
+                                            <td class="skill-th">※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Bootstrap</td>
+                                            <td class="skill-th">※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">JavaScript </td>
+                                            <td class="skill-th">2.5年 ※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 p-1 p-md-4">
+                            <div class="card h-100">
+                                <div class="card-body skill-card">
+                                    <h3 class="card-title">その他ツール</h3>
+                                    <p class="text-center">調べながら、基本的な利用・操作が可能です。</p>
+                                    <table class="skill-table">
+                                        <tr class="skill-tr">
+                                            <th class="skill-th">技術</th>
+                                            <th class="skill-th">経験年数</th>
+                                            <th class="skill-th">スキル</th>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">AS/400 (IBM i)</td>
+                                            <td class="skill-th">2.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">SVN</td>
+                                            <td class="skill-th">3.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Git/GitHub</td>
+                                            <td class="skill-th">※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Docker</td>
+                                            <td class="skill-th">※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                        <tr class="skill-tr">
+                                            <td class="skill-th">※Render</td>
+                                            <td class="skill-th">※0.5年</td>
+                                            <td class="skill-th">★★☆</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 p-1 p-md-4">
+                            <div class="card h-100">
+                                <div class="card-body skill-card">
+                                    <h3 class="card-title">取得資格</h3>
+                                    <ul class="licenseList list-unstyled text-center mt-4">
+                                        <li>基本情報技術者</li>
+                                        <li>ITパスポート</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="inner-section" id="works">
+                <div class="section-title-block">
+                    <h2 class="section-title">
+                        <span>Works</span>
+                    </h2>
+                </div>
+                <p class="explanation d-none d-md-block">
+                    画像もしくはタイトルをクリックで、詳細説明が開きます。
+                </p>
+
+                <p class="explanation d-md-none">
+                    画像もしくはタイトルをタップで、詳細説明が開きます。
+                </p>
+
+                <div class="container">
+                    <div class="row g-5">
+                        <div class="col-12 col-md-4 px-0 px-md-4">
+                            <div class="card h-100">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#recipeModal">
+                                    <img src="image/recipe-1_thum.png" class="card-img-top" alt="レシピ管理帳"></a>
+                                <div class="card-body">
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#recipeModal">
+                                        <h3 class="card-title fs-4">レシピ管理帳</h3>
+                                    </a>
+                                    <p class="card-text small text-center mt-3">レシピサイトのリンクを<br
+                                            class="d-none d-md-block">一括管理するアプリです。<br>
+                                        本番サイトは<a href="https://recipe-info.onrender.com" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline">こちら</a><br><br>
+                                        ※サンプルアカウント<br>
+                                        メールアドレス「sample@test.com」<br>
+                                        パスワード「admin」<br>
+                                        <br>
+                                        <a href="https://github.com/tmrszk/RecipeInfoRegister.git" target="_blank" rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline small">GitHub</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 px-0 px-md-4">
+                            <div class="card h-100">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal">
+                                    <img src="image/portfolio_thum.png" class="card-img-top" alt="ポートフォリオサイト"></a>
+                                <div class="card-body">
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal">
+                                        <h3 class="card-title fs-4">ポートフォリオサイト</h3>
+                                    </a>
+                                    <p class="card-text small text-center mt-3">当ポートフォリオサイトです。<br>
+                                        <br>
+                                        <a href="" target="_blank" rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline small">GitHub</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 px-0 px-md-4">
+                            <div class="card h-100">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#kakeiboModal">
+                                    <img src="image/recipe-1_thum.png" class="card-img-top" alt="レシピ管理帳"></a>
+                                <div class="card-body">
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#kakeiboModal">
+                                        <h3 class="card-title fs-4">PayPay家計簿</h3>
+                                    </a>
+                                    <p class="card-text small text-center mt-3">PayPayからダウンロードしたCSVファイルを取り込み、<br
+                                            class="d-none d-md-block">自動で家計簿をつけるアプリです。<br>
+                                        本番サイトは<a href="https://paypaykakeibo.onrender.com/" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline">こちら</a><br><br>
+                                        ※サンプルアカウント<br>
+                                        メールアドレス「demo_user」<br>
+                                        パスワード「demo_pw1207」<br>
+                                        <br>
+                                        <a href="https://github.com/tmrszk/paypaykakeibo.git" target="_blank" rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline small">GitHub</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- モーダル -->
+        <!--レシピ管理帳-->
+        <div class="modal fade" id="recipeModal" tabindex="-1" aria-labelledby="recipeModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-wide">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="recipeModalLabel">レシピ管理帳</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-5">
+                                    <p class="px-1 py-3">複数のお気に入りレシピサイトをまとめて管理するアプリです。
+                                        「あのレシピ、どのアプリのお気に入りに入れていたかな…」を解決するために開発しました。<br>
+                                        <br>
+                                        レシピサイトのURLを登録し、別タブで開けるようになっています。フリーワード、カテゴリで検索ができます。また、写真の登録も可能です。<br>
+                                        <br>
+                                        初めての個人開発ということもあり、基本的なCRUD操作実装の練習を兼ねています。<br>
+                                        <br>
+                                        【使用技術】<br>
+                                        java17/springBoot、PostgreSQL、html、css、javascript、bootstrap5、GitHub、Aiven、Render、Cron
+                                        job
+                                    </p>
+                                </div>
+                                <div class="col-12 col-md-7 p-0">
+                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                        </div>
+                                        <div class="carousel-inner px-5 px-md-5">
+                                            <div class="carousel-item active">
+                                                <img src="image/recipe-1.png" class="d-block w-100" alt="...">
+                                            </div>
+                                            <div class="carousel-item">
+                                                <img src="image/recipe-2.png" class="d-block w-100" alt="...">
+                                            </div>
+                                            <div class="carousel-item">
+                                                <img src="image/recipe-3.png" class="d-block w-100" alt="...">
+                                            </div>
+                                        </div>
+                                        <button class="carousel-control-prev" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Previous</span>
+                                        </button>
+                                        <button class="carousel-control-next" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Next</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--ポートフォリオ-->
+        <div class="modal fade" id="portfolioModal" tabindex="-1" aria-labelledby="portfolioModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-xl">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="portfolioModalLabel">ポートフォリオサイト</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-5">
+                                    <p class="px-1 py-3">当ポートフォリオサイトです。<br>
+                                        bootstrapの知識向上も兼ねて制作しました。<br>
+                                        モーダル、カルーセルなどを利用し、成果物をわかりやすく紹介できるよう工夫しました。<br>
+                                        <br>
+                                        【使用技術】<br>
+                                        html、css、bootstrap5、javascript<br>
+                                    </p>
+                                </div>
+                                <div class="col-12 col-md-7 p-0">
+                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                aria-label="Slide 1"></button>
+                                        </div>
+                                        <div class="carousel-inner px-5 px-md-5">
+                                            <div class="carousel-item active">
+                                                <img src="image/portfolio.png" class="d-block w-100" alt="...">
+                                            </div>
+                                        </div>
+                                        <button class="carousel-control-prev" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Previous</span>
+                                        </button>
+                                        <button class="carousel-control-next" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Next</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--PayPay家計簿-->
+        <div class="modal fade" id="kakeiboModal" tabindex="-1" aria-labelledby="kakeiboModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-wide">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="kakeiboModalLabel">PayPay家計簿</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-5">
+                                    <p class="px-1 py-3">PayPayからダウンロードしたCSVファイルを取り込み、自動で家計簿をつけるアプリです。<br>
+                                        私は日々の支払いのほとんどがPayPayかPayPayカードのため、PayPayの支払い履歴だけでも自動管理できる仕組みがあれば楽になりそうという思いで開発しました。<br>
+                                        <br>
+                                        支払先の名前と支出項目（固定費、食費日用品など）の紐づけマスタをあらかじめ登録しておくことで、CSVをアップロードする際に自動で支出項目との紐づけを行います（支払先名称とあいまい一致）。<br>
+                                        <br>
+                                        月ごとの支出サマリの確認、明細を1件ごとに確認・編集も行えます。<br>
+                                        予算を設定することで、当月の残り予算や支出ペースの確認も可能です。<br>
+                                        現金支出や他カードでの支払いも、手入力明細登録画面から対応できます。<br>
+                                        <br>
+                                        【使用技術】<br>
+                                        java17/springBoot、PostgreSQL、html、css、javascript、bootstrap5、GitHub、Aiven、Render、Cron
+                                        job
+                                    </p>
+                                </div>
+                                <div class="col-12 col-md-7 p-0">
+                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                        <div class="carousel-indicators">
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="0" class="active" aria-current="true"
+                                                aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                        </div>
+                                        <div class="carousel-inner px-5 px-md-5">
+                                            <div class="carousel-item active">
+                                                <img src="image/recipe-1.png" class="d-block w-100" alt="...">
+                                            </div>
+                                            <div class="carousel-item">
+                                                <img src="image/recipe-2.png" class="d-block w-100" alt="...">
+                                            </div>
+                                            <div class="carousel-item">
+                                                <img src="image/recipe-3.png" class="d-block w-100" alt="...">
+                                            </div>
+                                        </div>
+                                        <button class="carousel-control-prev" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Previous</span>
+                                        </button>
+                                        <button class="carousel-control-next" type="button"
+                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                            <span class="visually-hidden">Next</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="inner-section mx-auto maxWidth" id="moreAboutMe">
+                <div class="section-title-block">
+                    <h2 class="section-title">
+                        <span>More About Me</span>
+                    </h2>
+                </div>
+
+                <div class="container">
+                    <div class="contentBody">
+                        <h3 class="moreAboutMeTitle">大切にしたいこと</h3>
+                        <span class="d-block border-bottom mb-3"></span>
+                        <div class="moreAboutMeMain">
+                            <dl>
+                                <div class="dl-content">
+                                    <dt>全体像を把握すること</dt>
+                                    <dd>まず作業の目的や全体の流れ・データ構造を整理してから着手することを心がけています。見通しを立てて進めることで、認識の齟齬や、手戻りの少ない作業を目指しています。
+                                    </dd>
+                                </div>
+                                <div class="dl-content">
+                                    <dt>保守・運用を見据えた実装</dt>
+                                    <dd>基幹システムの保守・運用に携わった経験から、将来の機能追加や改修のしやすさ、エラー時の挙動まで考慮した設計を大切にしています。</dd>
+                                </div>
+                                <div class="dl-content">
+                                    <dt>認識のズレを防ぐこと</dt>
+                                    <dd>仕様の疑問点や作業の進捗は、相手が読みやすい形に整理してテキストで共有することを意識しています。認識を合わせながら、着実にタスクを進めていきます。
+                                    </dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <h3 class="moreAboutMeTitle">個人開発を始めたきっかけ</h3>
+                        <span class="d-block border-bottom mb-3"></span>
+                        <div class="moreAboutMeMain">
+                            <p>前職では既存システムの保守運用業務が中心で、開発メインの業務は多くありませんでした。<br>
+                                せっかくプログラミングを学ぶ機会があったのだから、自分の手で何か作ってみたいと思ったことがきっかけです。日常のちょっとした不便を解消できるツールを作ることが好きです。
+                            </p>
+                        </div>
+
+                        <h3 class="moreAboutMeTitle">趣味</h3>
+                        <span class="d-block border-bottom mb-3"></span>
+                        <div class="moreAboutMeMain mb-0">
+                            <dl>
+                                <div class="dl-content">
+                                    <dt>読書</dt>
+                                    <dd>特に思考整理に関する実用書や、ノンフィクションを読むのが好きです。休日は静かなカフェでゆっくり本を読みながらリフレッシュしています。</dd>
+                                </div>
+                                <div class="dl-content">
+                                    <dt>散歩</dt>
+                                    <dd>ショッピングモールや緑地公園などを散歩します。好きな焼き菓子を買ったり、公園で本を読んだり色々なことをしています。気分転換になるので、お気に入りの時間です。</dd>
+                                </div>
+                                <div class="dl-content">
+                                    <dt>イラスト制作</dt>
+                                    <dd>オリジナルのキャラクターを描くこともあります。色塗りは時間を忘れて集中できるので、一番好きな工程です。
+                                    </dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="inner-section mx-auto maxWidth" id="contact">
+                <div class="section-title-block">
+                    <h2 class="section-title">
+                        <span>Contact</span>
+                    </h2>
+                </div>
+                <div class="container">
+                    <div class="contentBody">
+                        <p>ご連絡は下記メールアドレスまでお願いいたします。 <br>※☆を@に差し替えてください。</p>
+                        <p>m.saito.9924☆gmail.com</p>
+                    </div>
+                </div>
+            </div>
+    </main>
+    <footer>
+        <div class="copyright">
+            &copy;2026 Saito's Portfolio
+        </div>
+    </footer>
+
+    <!--Bootstrap スクリプト-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!--スマホ版のメニューリンククリックで閉じるスクリプト-->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const offcanvasElement = document.getElementById('offcanvasNavbar');
+            const offcanvas = bootstrap.Offcanvas.getOrCreateInstance(offcanvasElement);
+
+            document.querySelectorAll('#offcanvasNavbar a[href^="#"]').forEach(link => {
+                link.addEventListener('click', () => {
+                    offcanvas.hide();
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
