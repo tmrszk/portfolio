@@ -209,6 +209,9 @@ nav {
         border: none;
     }
 
+    .hero {
+        height: 300px;
+    }
     /*
     .profileImage img {
         width: 70px;
@@ -225,6 +228,10 @@ nav {
         text-align: start;
     }
     */
+
+    .small-explanation {
+        font-size: 14.5px;
+    }
 
     .skill-container {
         padding: 0;
