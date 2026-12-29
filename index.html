@@ -329,7 +329,7 @@
                         <div class="col-12 col-md-4 px-0 px-md-4">
                             <div class="card h-100">
                                 <a href="#" data-bs-toggle="modal" data-bs-target="#kakeiboModal">
-                                    <img src="image/recipe-1_thum.png" class="card-img-top" alt="レシピ管理帳"></a>
+                                    <img src="image/kakeibo1-thum.png" class="card-img-top" alt="paypay家計簿"></a>
                                 <div class="card-body">
                                     <a href="#" data-bs-toggle="modal" data-bs-target="#kakeiboModal">
                                         <h3 class="card-title fs-4">PayPay家計簿</h3>
@@ -380,19 +380,29 @@
                                         初めての個人開発ということもあり、基本的なCRUD操作実装の練習を兼ねています。<br>
                                         <br>
                                         【使用技術】<br>
-                                        Java 17/Spring Boot、PostgreSQL、HTML、CSS、JavaScript、Bootstrap 5
+                                        Java 17/Spring Boot、PostgreSQL、HTML、CSS、JavaScript、Bootstrap 5<br>
+                                        <br>
+                                        本番サイトは<a href="https://recipe-info.onrender.com" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline">こちら</a><br>
+                                        ※サンプルアカウント<br>
+                                        メールアドレス「sample@test.com」<br>
+                                        パスワード「admin」<br>
+                                        <br>
+                                        <a href="https://github.com/tmrszk/RecipeInfoRegister.git" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline small">GitHub</a>
                                     </p>
                                 </div>
                                 <div class="col-12 col-md-7 p-0">
-                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                    <div id="carouselRecipe" class="carousel slide" data-bs-theme="dark">
                                         <div class="carousel-indicators">
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="0" class="active" aria-current="true"
-                                                aria-label="Slide 1"></button>
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                            <button type="button" data-bs-target="#carouselRecipe" data-bs-slide-to="0"
+                                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselRecipe" data-bs-slide-to="1"
+                                                aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselRecipe" data-bs-slide-to="2"
+                                                aria-label="Slide 3"></button>
                                         </div>
                                         <div class="carousel-inner px-5 px-md-5">
                                             <div class="carousel-item active">
@@ -406,12 +416,12 @@
                                             </div>
                                         </div>
                                         <button class="carousel-control-prev" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            data-bs-target="#carouselRecipe" data-bs-slide="prev">
                                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Previous</span>
                                         </button>
                                         <button class="carousel-control-next" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            data-bs-target="#carouselRecipe" data-bs-slide="next">
                                             <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Next</span>
                                         </button>
@@ -450,9 +460,9 @@
                                     </p>
                                 </div>
                                 <div class="col-12 col-md-7 p-0">
-                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                    <div id="carouselPortfolio" class="carousel slide" data-bs-theme="dark">
                                         <div class="carousel-indicators">
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
+                                            <button type="button" data-bs-target="#carouselPortfolio"
                                                 data-bs-slide-to="0" class="active" aria-current="true"
                                                 aria-label="Slide 1"></button>
                                         </div>
@@ -462,12 +472,12 @@
                                             </div>
                                         </div>
                                         <button class="carousel-control-prev" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            data-bs-target="#carouselPortfolio" data-bs-slide="prev">
                                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Previous</span>
                                         </button>
                                         <button class="carousel-control-next" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            data-bs-target="#carouselPortfolio" data-bs-slide="next">
                                             <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Next</span>
                                         </button>
@@ -507,38 +517,48 @@
                                         現金支出や他カードでの支払いも、手入力明細登録画面から対応できます。<br>
                                         <br>
                                         【使用技術】<br>
-                                        Java 17/Spring Boot、PostgreSQL、HTML、CSS、JavaScript、Bootstrap 5
+                                        Java 17/Spring Boot、PostgreSQL、HTML、CSS、JavaScript、Bootstrap 5<br>
+                                        <br>
+                                        本番サイトは<a href="https://paypaykakeibo.onrender.com/" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline">こちら</a><br>
+                                        ※サンプルアカウント<br>
+                                        メールアドレス「demo_user」<br>
+                                        パスワード「demo_pw1207」<br>
+                                        <br>
+                                        <a href="https://github.com/tmrszk/paypaykakeibo.git" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="link-primary text-decoration-underline small">GitHub</a>
                                     </p>
                                 </div>
                                 <div class="col-12 col-md-7 p-0">
-                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-theme="dark">
+                                    <div id="carouselKakeibo" class="carousel slide" data-bs-theme="dark">
                                         <div class="carousel-indicators">
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="0" class="active" aria-current="true"
-                                                aria-label="Slide 1"></button>
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="1" aria-label="Slide 2"></button>
-                                            <button type="button" data-bs-target="#carouselExampleIndicators"
-                                                data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                            <button type="button" data-bs-target="#carouselKakeibo" data-bs-slide-to="0"
+                                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                                            <button type="button" data-bs-target="#carouselKakeibo" data-bs-slide-to="1"
+                                                aria-label="Slide 2"></button>
+                                            <button type="button" data-bs-target="#carouselKakeibo" data-bs-slide-to="2"
+                                                aria-label="Slide 3"></button>
                                         </div>
                                         <div class="carousel-inner px-5 px-md-5">
                                             <div class="carousel-item active">
-                                                <img src="image/recipe-1.png" class="d-block w-100" alt="...">
+                                                <img src="image/kakeibo1.png" class="d-block w-100" alt="...">
                                             </div>
                                             <div class="carousel-item">
-                                                <img src="image/recipe-2.png" class="d-block w-100" alt="...">
+                                                <img src="image/kakeibo2.png" class="d-block w-100" alt="...">
                                             </div>
                                             <div class="carousel-item">
-                                                <img src="image/recipe-3.png" class="d-block w-100" alt="...">
+                                                <img src="image/kakeibo3.png" class="d-block w-100" alt="...">
                                             </div>
                                         </div>
                                         <button class="carousel-control-prev" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                            data-bs-target="#carouselKakeibo" data-bs-slide="prev">
                                             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Previous</span>
                                         </button>
                                         <button class="carousel-control-next" type="button"
-                                            data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                            data-bs-target="#carouselKakeibo" data-bs-slide="next">
                                             <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                             <span class="visually-hidden">Next</span>
                                         </button>
